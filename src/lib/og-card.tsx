@@ -26,22 +26,22 @@ const px = (appPixels: number) => appPixels * SCALE
 
 // Dark theme tokens, resolved. Alpha variants are pre-composited over the
 // surface behind them, because satori has no rgba-over-parent blending.
-const BG = '#181715' //            --background            30 6% 9%
-const CARD = '#201f1d' //          --card                  30 6% 12%
-const FG = '#f6f5f4' //            --foreground            40 8% 96%
+export const BG = '#181715' //            --background            30 6% 9%
+export const CARD = '#201f1d' //          --card                  30 6% 12%
+export const FG = '#f6f5f4' //            --foreground            40 8% 96%
 const FG_80 = '#c9c8c7' //         foreground/80
-const MUTED = '#aaa6a1' //         --muted-foreground      30 5% 65%
+export const MUTED = '#aaa6a1' //         --muted-foreground      30 5% 65%
 const MUTED_50 = '#615f5b' //      muted-foreground/50
 const MUTED_40 = '#52504d' //      muted-foreground/40
 const MUTED_BG = '#2d2b29' //      --muted / --secondary   30 5% 17%
 const INPUT = '#33312e' //         --input                 30 5% 19%
 const BORDER_60 = '#2e2d2a' //     border/60 over --card
-const BORDER_50 = '#282724' //     border/50 over --background
+export const BORDER_50 = '#282724' //     border/50 over --background
 const BORDER_40 = '#252321' //     border/40
 const BORDER_30 = '#211f1e' //     border/30
 const SECONDARY_40 = '#211f1d' //  secondary/40 over --background
 const SECONDARY_20 = '#1c1b19' //  secondary/20
-const CARDINAL = '#da2f2f' //      --primary               0 70% 52%
+export const CARDINAL = '#da2f2f' //      --primary               0 70% 52%
 const PRIMARY_05 = '#221818' //    primary/5
 const PRIMARY_30 = '#521e1e' //    primary/30
 
@@ -62,7 +62,7 @@ function ratingColor(rating: string): string {
  * A failure here is not worth failing a build over: the card falls back to
  * satori's built-in face, which is a worse-looking share image and nothing more.
  */
-async function loadGoogleFont(family: string): Promise<ArrayBuffer | null> {
+export async function loadGoogleFont(family: string): Promise<ArrayBuffer | null> {
   try {
     const res = await fetch(`https://fonts.googleapis.com/css2?family=${family}`, {
       headers: { 'User-Agent': 'Mozilla/5.0' },

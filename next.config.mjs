@@ -24,6 +24,8 @@ const nextConfig = {
     // the full dump the way /browse does. Static at build, but traced anyway.
     '/opengraph-image': ['./data/catalog/full.json', './data/catalog/light.json'],
     '/twitter-image': ['./data/catalog/full.json', './data/catalog/light.json'],
+    // A shared schedule's link preview draws its classes' meetings from the full dump.
+    '/s/image': ['./data/catalog/full.json'],
     '/sitemap.xml': ['./data/catalog/light.json'],
   },
   // Course and department pages moved to the root: /courses/CS106B is now
