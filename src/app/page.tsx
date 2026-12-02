@@ -4,6 +4,7 @@ import { CourseList } from '@/components/course-list';
 import { SiteHeader } from '@/components/site-header';
 import { FilterSidebar } from '@/components/filter-sidebar';
 import { BrowsePageShell } from '@/components/browse-page-shell';
+import { ShutdownBanner } from '@/components/shutdown-banner';
 
 // Canonicalize every filtered catalog URL (?depts=..., ?q=...) to the bare
 // origin, so search engines don't index thousands of filter permutations.
@@ -19,6 +20,7 @@ export default function CatalogPage() {
   return (
     <Suspense fallback={<BrowsePageShell />}>
       <div className="flex flex-col h-screen overflow-hidden bg-background">
+        <ShutdownBanner />
         <SiteHeader />
 
         <div className="flex flex-1 overflow-hidden">
